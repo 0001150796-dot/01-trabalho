@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <title>Home</title>
+  <style>
+    body{font-family:Arial,sans-serif;padding:20px}
+    #createdMsg{position:fixed;top:16px;left:50%;transform:translateX(-50%);background:#28a745;color:#fff;padding:10px 16px;border-radius:6px;font-weight:600}
+    #sairBtn{margin-top:20px;padding:8px 12px;background:#e74c3c;color:#fff;border:none;border-radius:4px;cursor:pointer}
+  </style>
+</head>
+<body>
+  <div id="createdMsg">Site criado com sucesso</div>
+
+  <h1>Informática para Internet</h1>
+  <p>Bem-vindo ao sistema!</p>
+
+  <button id="sairBtn" type="button">Sair</button>
+
+  <script>
+    setTimeout(()=>{ const e=document.getElementById('createdMsg'); if(e) e.remove(); },2000);
+    document.getElementById('sairBtn').addEventListener('click',()=>location.href='index.html');
+  </script>
+
+  <script src="script.js"></script>
+</body>
+</html>
